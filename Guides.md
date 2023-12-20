@@ -109,7 +109,21 @@ Muted tracks have grayed out audio clips.
 
 Then select all tracks with e.g. “**Ctrl + A**” hotkey and go to „_File→ Export→ Export Multiple_“ or alternatively use the „**Ctrl + Shift + L**“ hotkey. Doing that will open up the „[_Export Multiple_](https://manual.audacityteam.org/man/export_multiple.html)“ window. Before exporting, make sure the „_raw_“ folder is empty. The preferences have to be as in next image below shown.
 
+![Missing Figure8](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/ExportMultiple01.png)
 
+* _A = Select "raw" folder in template folder_
+* _B = WAV format is required for automatic renaming_
+* _C = 16-bit works and has been tested_
+* _D = This is required for automatic renaming_
+* _E = This is required for automatic renaming_
+
+When you click the „_Export_“ button, the „_Edit Metadata Tags_“ window opens. To load the correct file, click the „_Load_“ button and navigate to the location of the specific **XML** file (see image below).
+
+![Missing Figure9](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/ExportMultiple02.png)
+
+* _A = navigate to the template folder_
+* _B = select specific XML_
+* _C = do not change the selected tags_
 
 ***
 Click on the flag to read the English description: 
