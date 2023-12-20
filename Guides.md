@@ -2,7 +2,7 @@ WORK IN PROGRESS!
 
 Klicke auf die Flagge, um die deutsche Beschreibung zu lesen: 
 
-[🇩🇪](https://github.com/Incrementis/IEEE-Audacity-Savefiles-for-Player-Character-/wiki/Guides#german-)
+[🇩🇪](https://github.com/Incrementis/IEEE-Audacity-Savefiles-for-Player-Character-/wiki/Guides#deutsch-)
 
 # English 🇬🇧 
 ## Quick Guide (not recommended)
@@ -167,38 +167,38 @@ Click on the flag to read the English description:
 
 
 # Deutsch 🇩🇪 
-## Quick Guide (not recommended)
-1. Download and install [Audacity](https://www.audacityteam.org/)
+## Kurzanleitung (nicht empfohlen)
+1. Laden Sie [Audacity](https://www.audacityteam.org/) herunter und installieren Sie es
 
-2. Load the required save file, e.g. „_EN_PlayerCharacterSoD.aup3_“
+2. Laden Sie die erforderliche Sicherungsdatei, z.B. „_EN_PlayerCharacterSoD.aup3_“
 
-3. You can delete the placeholder recordings, but **do not delete the tracks and/or change their positions**, as the correct order is required for the correct numbering of the tracks.
+3. Sie können die Platzhalter-Aufnahmen löschen, jedoch **löschen Sie nicht die Aufnahmespuren und/oder verändern Sie nicht deren Position**, da für die korrekte Nummerierung der Audiospuren die richtige Reihenfolge erforderlich ist.
 
-4. Do your recordings.
+4. Machen Sie ihre Ton-Aufnahmen.
 
-5. In „_Edit/Preferences…_“ check the „**Show Metadata Tags editor before export**“ ceckbox.
+5. Aktivieren Sie unter „_Edit/Preferences…_“ das Kontrollkästchen  „**Show Metadata Tags editor before export**“.
 
-6. Make sure the „_raw_“ folder is empty before exporting. Otherwise, old files will remain and the folder will end up containing sound files that may not be needed. 
+6. Stellen Sie sicher, dass der Ordner „_raw_“ vor dem Exportieren leer ist. Andernfalls bleiben alte Dateien erhalten und der Ordner enthält am Ende Sounddateien, die möglicherweise nicht benötigt werden. 
 
-7. Export all audiotracks to „_IEEE-Audacity-Savefiles-for-Player-Character-\<game>\raw_“.
+7. Exportieren Sie **alle** Audiotracks nach „_IEEE-Audacity-Savefiles-for-Player-Character-\<game>\raw_“.
 
-8. **Important**: „_Numbering before Label/Track Name_“ **must** be selected!
+8. **Wichtig**: „Numbering before Label/Track Name“ **muss** ausgewählt sein!
 
-9. **Optional**: Enter the following metadata „**Artist Name, Album Title, Year and Genre**“.
+9. **Optional**: Geben Sie die folgenden Metadaten ein „**Artist Name, Album Title, Year and Genre**“.
 
-10. Check the box next to „**Don’t show this when exporting audio**“ and click „**Export**“ button.
+10. Aktivieren Sie das Kontrollkästchen neben „**Don’t show this when exporting audio**“ und klicken Sie auf die Schaltfläche „**Export**“.
 
-11. Make sure the „_renamed_“ folder is empty before files are automatically renamed.
+11. Stellen Sie sicher, dass der  „_renamed_“ Ordner leer ist, bevor Dateien automatisch umbenannt werden.
 
-12. In “<game>_AsfPC_name_changer.bat_” change the line `Set name=!_DEMO` to a desired name. A maximum of 6 characters is allowed and a minimum of 4 characters is recommended.
+12. Verändern Sie in “_<game>_AsfPC_name_changer.bat_” die Zeile `Set name=!_DEMO` mit einem Namen den Sie wollen. Es sind maximal 6 Zeichen zulässig und mindestens 4 Zeichen werden empfohlen.
 
-13. Start „<game>_AsfPC_name_changer.bat_“ .
+13. Starten Sie „<game>_AsfPC_name_changer.bat_“ .
 
-14. The renamed files can be found in the „_renamed_“ folder.
+14. Die umbenannten Dateien finden Sie im Ordner „_renamed_“.
 
-15. Delete any sound files you don't need.
+15. Löschen Sie alle Sounddateien, die Sie nicht benötigen.
 
-16. Done!
+16. Fertig!
 
 ## Detailed Guide (recommended)
 
