@@ -203,44 +203,45 @@ Click on the flag to read the English description:
 ## Detailed Guide (recommended)
 
 ### Audacity
-Before the audacity save files can be used, it is necessary to install [Audacity](https://www.audacityteam.org/). Audacity is an audio editing and recording application. There are a many [youtube videos](https://www.youtube.com/results?search_query=Audacity) about it and there is also an instruction [manual](https://manual.audacityteam.org/). The GitHub repository can be found [here](https://github.com/audacity), but it can also be downloaded from the [official website](https://www.audacityteam.org/).
-The first step is to [install Audacity](https://support.audacityteam.org/basics/downloading-and-installing-audacity). The installation steps are not covered as there are many helpful sources for them.
+Bevor die [Audacity](https://www.audacityteam.org/)-Speicherdateien verwendet werden können, ist es notwendig, Audacity zu installieren. Audacity ist eine Audiobearbeitungs- und Aufnahmeanwendung. Es gibt viele [youtube videos](https://www.youtube.com/results?search_query=Audacity) darüber und es gibt auch eine [Bedienungsanleitung](https://manual.audacityteam.org/). Das GitHub-Repository finden Sie [hier](https://github.com/audacity), es kann aber auch von der [offiziellen Website](https://www.audacityteam.org/) heruntergeladen werden.
+Der erste Schritt besteht darin, [Audacity zu installieren](https://support.audacityteam.org/basics/downloading-and-installing-audacity). Die Installationsschritte werden hier nicht behandelt, da es dafür bereits viele hilfreiche Quellen im Internet gibt.
 
-### What is IEEE ASfPC?
+### Was ist IEEE ASfPC?
 
-_IEEE AsfPC_ is a short for „**Infinity Engine Enhanced Edition Audacity Savefiles for Player Character**“.
-The intent of _IEEE ASfPC_ is to provide the ability to record sound files for the main character in the Infinity Engine Enhanced Edition games. Planescape Torment Enhanced Edition is excluded from this, as the main character in this game already has a distinctive voice.
-Each game has its own Audacity save files and a batch file. The save files contain labeled tracks with lines recorded by default (see image below).
+_IEEE ASfPC_ ist eine Abkürzung für „**Infinity Engine Enhanced Edition Audacity Savefiles for Player Character**“.
+Die Absicht von _IEEE ASfPC_ besteht darin, die Möglichkeit zu bieten, Sounddateien für die Hauptfigur in den Infinity Engine Enhanced Edition-Spielen aufzunehmen. Planescape Torment Enhanced Edition ist hiervon ausgenommen, da die Hauptfigur in diesem Spiel bereits über eine unverwechselbare Stimme verfügt.
+Jedes Spiel verfügt über eigene Audacity-Sicherungsdateien und eine Batch-Datei. Die Sicherungsdateien enthalten beschriftete Aufnahmespuren mit standardmäßig aufgezeichneten Audio-Clip (siehe untere Abbildung).
 
 ![Missing Figure1](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/AudacityTracks01.png)
 
-The batch file is intended to automate the naming of the recorded files after export. The relevant voice lines have been carefully filtered out of the game without compromising the consistency too much compared to the existing old voice lines in the game.
-The following games have save files for different languages: 
+Die Batchdatei soll die Umbenennung der aufgezeichneten Sounddateien nach dem Export automatisieren. Die relevanten zu sprechenden Zeilen wurden sorgfältig aus dem Spiel herausgefiltert, ohne die Konsistenz im Vergleich zu den vorhandenen alten zu sprechenden Zeilen im Spiel zu sehr zu beeinträchtigen.
+Die folgenden Spiele verfügen über Audacity-Sicherungsdateien für verschiedene Sprachen:
+
 * **BGEE**(_Baldur’s Gate Enhanced Edition_) 
 * **SoD**(_Siege of Dragonspear_)
 * **BG2EE**(_Baldur’s Gate 2 Enhanced Edition_) 
 * **IWDEE**(_Icewind Dale Enhanced Edition_) 
 
-### Load Audacity Save File
-After installing Audacity, open the save file that suits your needs. Of course there is more than one way to do this.
-The easiest way is to double-click on a savefile with the left mouse button (see image below).
+### Einlesen der Audacity-Sicherungsdatei
+Öffnen Sie nach der Installation von Audacity die Sicherungsdatei, die Ihren Anforderungen entspricht. Natürlich gibt es mehr als eine Möglichkeit, dies zu tun.
+Der einfachste Weg ist ein Doppelklick mit der linken Maustaste auf eine Sicherungsdatei (siehe untere Abbildung).
 
 ![Missing Figure2](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/Folder01.png)
 
-Another option is to start Audacity first and then load the file(see image below).
+Eine andere Möglichkeit besteht darin, zuerst Audacity zu starten und dann die Datei zu laden (siehe untere Abbildung).
 
 ![Missing Figure3](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/AudacityOpenFile01.png)
 
-It doesn’t matter which way you prefer.
+Es spielt keine Rolle, welche Vorgehensweise Sie bevorzugen.
 
-### Content Audacity Savefile
-Depending on the games Audacity savefile, there will be different numbers of tracks, different nameing, different labeling of the tracks and audio clips visible(see image below).
+### Inhalt der Audacity-Sicherungsdatei
+Abhängig von der Audacity-Sicherungsdatei des Spiels werden unterschiedliche Anzahlen von Aufnahmespuren, unterschiedliche Namen, unterschiedliche Beschriftungen der Aufnahmespuren(Labels) und sichtbare Audio-Clips angezeigt (siehe untere Abbildung).
 
 ![Missing Figure4](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/AudacityTracks02.png)
-* _A = track name_
-* _B = label name_
-* _C = track(stereo)_
-* _D = recorded audio clip_
+* _A = Name der Aufnahmespur_
+* _B = Beschriftung_
+* _C = Aufnahmespur(stereo)_
+* _D = Aufgenommene Spur_
 
 **Important:** 
 You can delete the placeholder audio clips, but ⚠️ **do not delete the tracks and/or change their positions** ⚠️ , as the correct order is required for the correct numbering of the tracks.Do not delete any track or change its position.
