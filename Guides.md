@@ -165,14 +165,158 @@ Click on the flag to read the English description:
 
 [🇬🇧](https://github.com/Incrementis/IEEE-Audacity-Savefiles-for-Player-Character-/wiki/Guides#english-)
 
-[This](https://github.com/Incrementis/IEEE-Audacity-Savefiles-for-Player-Character-/issues/1#issuecomment-1774183908) has to be added as recommendation for the base name which is used for the sound files! This is MISSING in the guides!
 
-Temporarily check the following links:
+# German 🇩🇪 
+## Quick Guide (not recommended)
+1. Download and install [Audacity](https://www.audacityteam.org/)
 
-Guide in English:
+2. Load the required save file, e.g. „_EN_PlayerCharacterSoD.aup3_“
 
-https://github.com/Incrementis/IEEE-Audacity-Savefiles-for-Player-Character-/blob/main/guides/EN_HowTo.pdf
+3. You can delete the placeholder recordings, but **do not delete the tracks and/or change their positions**, as the correct order is required for the correct numbering of the tracks.
 
-Guide in German: 
+4. Do your recordings.
 
-https://github.com/Incrementis/IEEE-Audacity-Savefiles-for-Player-Character-/blob/main/guides/GER_HowTo.pdf
+5. In „_Edit/Preferences…_“ check the „**Show Metadata Tags editor before export**“ ceckbox.
+
+6. Make sure the „_raw_“ folder is empty before exporting. Otherwise, old files will remain and the folder will end up containing sound files that may not be needed. 
+
+7. Export all audiotracks to „_IEEE-Audacity-Savefiles-for-Player-Character-\<game>\raw_“.
+
+8. **Important**: „_Numbering before Label/Track Name_“ **must** be selected!
+
+9. **Optional**: Enter the following metadata „**Artist Name, Album Title, Year and Genre**“.
+
+10. Check the box next to „**Don’t show this when exporting audio**“ and click „**Export**“ button.
+
+11. Make sure the „_renamed_“ folder is empty before files are automatically renamed.
+
+12. In “<game>_AsfPC_name_changer.bat_” change the line `Set name=!_DEMO` to a desired name. A maximum of 6 characters is allowed and a minimum of 4 characters is recommended.
+
+13. Start „<game>_AsfPC_name_changer.bat_“ .
+
+14. The renamed files can be found in the „_renamed_“ folder.
+
+15. Delete any sound files you don't need.
+
+16. Done!
+
+## Detailed Guide (recommended)
+
+### Audacity
+Before the audacity save files can be used, it is necessary to install [Audacity](https://www.audacityteam.org/). Audacity is an audio editing and recording application. There are a many [youtube videos](https://www.youtube.com/results?search_query=Audacity) about it and there is also an instruction [manual](https://manual.audacityteam.org/). The GitHub repository can be found [here](https://github.com/audacity), but it can also be downloaded from the [official website](https://www.audacityteam.org/).
+The first step is to [install Audacity](https://support.audacityteam.org/basics/downloading-and-installing-audacity). The installation steps are not covered as there are many helpful sources for them.
+
+### What is IEEE ASfPC?
+
+_IEEE AsfPC_ is a short for „**Infinity Engine Enhanced Edition Audacity Savefiles for Player Character**“.
+The intent of _IEEE ASfPC_ is to provide the ability to record sound files for the main character in the Infinity Engine Enhanced Edition games. Planescape Torment Enhanced Edition is excluded from this, as the main character in this game already has a distinctive voice.
+Each game has its own Audacity save files and a batch file. The save files contain labeled tracks with lines recorded by default (see image below).
+
+![Missing Figure1](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/AudacityTracks01.png)
+
+The batch file is intended to automate the naming of the recorded files after export. The relevant voice lines have been carefully filtered out of the game without compromising the consistency too much compared to the existing old voice lines in the game.
+The following games have save files for different languages: 
+* **BGEE**(_Baldur’s Gate Enhanced Edition_) 
+* **SoD**(_Siege of Dragonspear_)
+* **BG2EE**(_Baldur’s Gate 2 Enhanced Edition_) 
+* **IWDEE**(_Icewind Dale Enhanced Edition_) 
+
+### Load Audacity Save File
+After installing Audacity, open the save file that suits your needs. Of course there is more than one way to do this.
+The easiest way is to double-click on a savefile with the left mouse button (see image below).
+
+![Missing Figure2](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/Folder01.png)
+
+Another option is to start Audacity first and then load the file(see image below).
+
+![Missing Figure3](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/AudacityOpenFile01.png)
+
+It doesn’t matter which way you prefer.
+
+### Content Audacity Savefile
+Depending on the games Audacity savefile, there will be different numbers of tracks, different nameing, different labeling of the tracks and audio clips visible(see image below).
+
+![Missing Figure4](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/AudacityTracks02.png)
+* _A = track name_
+* _B = label name_
+* _C = track(stereo)_
+* _D = recorded audio clip_
+
+**Important:** 
+You can delete the placeholder audio clips, but ⚠️ **do not delete the tracks and/or change their positions** ⚠️ , as the correct order is required for the correct numbering of the tracks.Do not delete any track or change its position.
+
+To record on a specific track, you must first select it and then press the “_Record_” button. Here is a more [detailed guide](https://manual.audacityteam.org/man/record.html).
+
+To prevent a new track from being created when recording, the „_Recording_“ settings should be as follows (see image below):
+
+![Missing Figure5](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/Preferences_Recording01.png)
+
+* „_Record on a new track_“ has to be unchecked.
+
+To open the „_Preference_“ window use the „**Ctrl + P**“ hotkey or go to „_Edit_“.
+
+### Export All Tracks
+When recording is complete, the audio clips need to be exported as WAV sound files. Before this step, there is an option to enable editable metadata (see image below).
+
+![Missing Figure6](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/Preferences_%20Import_%20Export01.png)
+
+* „_Show Metadata Tags editor before export_“ has to be checked.
+
+**Important:** 
+Next, make sure that every track ⚠️  **is not muted or soloed** (see image below).**First, look for an active “_Solo_” button** ⚠️ , as an active “_Solo_” automatically mutes the other tracks! Muted tracks are not exported.
+
+![Missing Figure7](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/SoloVsMute01.png)
+
+Muted tracks have grayed out audio clips.
+
+Then select all tracks with e.g. “**Ctrl + A**” hotkey and go to „_File→ Export→ Export Multiple_“ or alternatively use the „**Ctrl + Shift + L**“ hotkey. Doing that will open up the „[_Export Multiple_](https://manual.audacityteam.org/man/export_multiple.html)“ window. Before exporting, make sure the „_raw_“ folder is empty. The preferences have to be as in next image below shown.
+
+![Missing Figure8](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/ExportMultiple01.png)
+
+* _A = Select "raw" folder in template folder_
+* _B = WAV format is required for automatic renaming_
+* _C = 16-bit works and has been tested_
+* _D = This is required for automatic renaming_
+* _E = This is required for automatic renaming_
+
+When you click the „_Export_“ button, the „_Edit Metadata Tags_“ window opens. To load the correct file, click the „_Load_“ button and navigate to the location of the specific **XML** file (see image below).
+
+![Missing Figure9](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/ExportMultiple02.png)
+
+* _A = navigate to the template folder_
+* _B = select specific XML_
+* _C = do not change the selected tags_
+
+Change the tags you need except “**Track Title**” and “**Track Number**”. Also, check the box next to "**Do not show when exporting audio**" unless you want to manually enter each tag field for each exported sound clip. If you made a typo in a field and want to access the metadata again when exporting tracks, you must follow the steps already explained in [here in first image](https://github.com/Incrementis/IEEE-Audacity-Savefiles-for-Player-Character-/wiki/Guides#export-all-tracks).
+After the multiple export into the „_raw_“ folder, the result could look like in image below.
+
+![Missing Figure10](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/RawExport01.png)
+
+* _A = Right click and you can select tags like “track number”_
+* _B = Left click on the track number tag to sort by that_
+
+
+### Rename All Soundfiles
+The renaming is internally relevant to the game. In order for the game system to know what to do with the file, it must be renamed accordingly. Before renaming the exported sound files, make sure that the “_renamed_” folder is completely empty.
+Now right-click on the batch file “<game>_AsfPC_name_changer.bat_”, open it with a text editor(e.g. [Notepad++](https://notepad-plus-plus.org/downloads/)) and change the line shown in image below to a new name that in your opinion fits best. Save the changes with e.g. „**Ctrl + S**“ hotkey!
+
+![Missing Figure11](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/Batch01.png)
+
+* _For instance, changed „!_DEMO“ to „MyName“_
+**Important:**
+A ⚠️ **maximum of 6 characters are allowed** for the name! A **minimum of 4 characters** ⚠️  is recommended([why 4 characters?](https://github.com/Incrementis/IEEE-Audacity-Savefiles-for-Player-Character-/issues/1)).
+
+Double left click the batch file “<game>_AsfPC_name_changer.bat_” to start the automatic renaming. Every file in „_raw_“ will be renamed and copied to „_renamed_“ folder(see image below for an example).
+
+![Missing Figure12](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/RenamingExample01.png)
+
+You can delete any sound files in the “_renamed_” folder that were not recorded or is needed.
+Congratulations, that's basically it and you've reached the end of this guide.
+
+If you would like to learn more about the names and their postfixes, please check out the following sources:
+
+* [BG:EE (Baldur's Gate:Enhanced Edition)](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Tables/BGEE/charsnd2DA_SLOTS.pdf)
+* [SoD (Siege of Dragonspear)](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Tables/SoD/charsnd2DA_SLOTS.pdf)
+* [BG2:EE (Baldur's Gate 2:Enhanced Edition)](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Tables/BGEE2/charsnd2DA_SLOTS.pdf)
+* [IWD:EE (Icewind Dale:Enhanced Edition)](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Tables/IWDEE/charsnd2DA_SLOTS.pdf)
+* gibberlings3 [adding soundsets to the ees using the ee soundset tool](https://www.gibberlings3.net/forums/topic/34560-adding-soundsets-to-the-ees-using-the-ee-soundset-tool/)
