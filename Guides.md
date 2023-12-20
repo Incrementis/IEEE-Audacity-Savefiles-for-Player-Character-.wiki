@@ -40,10 +40,35 @@ Klicke auf die Flagge, um die deutsche Beschreibung zu lesen:
 
 16. Done!
 
+## Detailed Guide (recommended)
+
+### Audacity
+Before the audacity save files can be used, it is necessary to install [Audacity](https://www.audacityteam.org/). Audacity is an audio editing and recording application. There are a many [youtube videos](https://www.youtube.com/results?search_query=Audacity) about it and there is also an instruction [manual](https://manual.audacityteam.org/). The GitHub repository can be found [here](https://github.com/audacity), but it can also be downloaded from the [official website](https://www.audacityteam.org/).
+The first step is to [install Audacity](https://support.audacityteam.org/basics/downloading-and-installing-audacity). The installation steps are not covered as there are many helpful sources for them.
+
+### What is IEEE ASfPC?
+
+_IEEE AsfPC_ is a short for „**Infinity Engine Enhanced Edition Audacity Savefiles for Player Character**“.
+The intent of _IEEE ASfPC_ is to provide the ability to record sound files for the main character in the Infinity Engine Enhanced Edition games. Planescape Torment Enhanced Edition is excluded from this, as the main character in this game already has a distinctive voice.
+Each game has its own Audacity save files and a batch file. The save files contain labeled tracks with lines recorded by default (see image below).
+![Missing Figure1](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/AudacityTracks01.png)
+
+The batch file is intended to automate the naming of the recorded files after export. The relevant voice lines have been carefully filtered out of the game without compromising the consistency too much compared to the existing old voice lines in the game.
+The following games have save files for different languages: 
+* **BGEE**(_Baldur’s Gate Enhanced Edition_) 
+* **SoD**(_Siege of Dragonspear_)
+* **BG2EE**(_Baldur’s Gate 2 Enhanced Edition_) 
+* **IWDEE**(_Icewind Dale Enhanced Edition_) 
+
+### Load Audacity Save File
+After installing Audacity, open the save file that suits your needs. Of course there is more than one way to do this.
+The easiest way is to double-click on a savefile with the left mouse button (see image below).
+
+
 
 Click on the flag to read the English description: 
 
-[🇬🇧](#)
+[🇬🇧](https://github.com/Incrementis/IEEE-Audacity-Savefiles-for-Player-Character-/wiki/Guides#english-)
 
 [This](https://github.com/Incrementis/IEEE-Audacity-Savefiles-for-Player-Character-/issues/1#issuecomment-1774183908) has to be added as recommendation for the base name which is used for the sound files! This is MISSING in the guides!
 
