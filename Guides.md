@@ -139,6 +139,7 @@ Now right-click on the batch file “<game>_AsfPC_name_changer.bat_”, open it 
 ![Missing Figure11](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/Batch01.png)
 
 * _For instance, changed „!_DEMO“ to „MyName“_
+
 **Important:**
 A ⚠️ **maximum of 6 characters are allowed** for the name! A **minimum of 4 characters** ⚠️  is recommended([why 4 characters?](https://github.com/Incrementis/IEEE-Audacity-Savefiles-for-Player-Character-/issues/1)).
 
