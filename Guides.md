@@ -125,6 +125,9 @@ When you click the „_Export_“ button, the „_Edit Metadata Tags_“ window 
 * _B = select specific XML_
 * _C = do not change the selected tags_
 
+Change the tags you need except “**Track Title**” and “**Track Number**”. Also, check the box next to "**Do not show when exporting audio**" unless you want to manually enter each tag field for each exported sound clip. If you made a typo in a field and want to access the metadata again when exporting tracks, you must follow the steps already explained in [here](#).
+After the multiple export into the „raw“ folder, the result could look like Figure10.
+
 ***
 Click on the flag to read the English description: 
 
