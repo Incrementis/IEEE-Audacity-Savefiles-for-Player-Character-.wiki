@@ -297,24 +297,25 @@ Nach dem Export in den „_raw_“-Ordner könnte das Ergebnis wie in der untere
 * _B = Klicken Sie mit der linken Maustaste auf die Titelnummer, um danach zu sortieren_
 
 
-### Rename All Soundfiles
-The renaming is internally relevant to the game. In order for the game system to know what to do with the file, it must be renamed accordingly. Before renaming the exported sound files, make sure that the “_renamed_” folder is completely empty.
-Now right-click on the batch file “<game>_AsfPC_name_changer.bat_”, open it with a text editor(e.g. [Notepad++](https://notepad-plus-plus.org/downloads/)) and change the line shown in image below to a new name that in your opinion fits best. Save the changes with e.g. „**Ctrl + S**“ hotkey!
+### Umbenennen der Sounddateiens
+Die Umbenennung ist für das Spiel intern relevant. Damit das Spielsystem weiß, was mit der Datei zu tun ist, muss sie entsprechend umbenannt werden. Stellen Sie vor dem Umbenennen der exportierten Sounddateien sicher, dass der Ordner „_renamed_“ vollständig leer ist.
+Klicken Sie nun mit der rechten Maustaste auf die Batch-Datei “<game>_AsfPC_name_changer.bat_”, öffnen Sie sie mit einem Texteditor(z.B. [Notepad++](https://notepad-plus-plus.org/downloads/)) und ändern Sie die in der unteren Abbildung gezeigte Zeile in einen neuen Namen, der Ihrer Meinung nach am besten passt. Speichern Sie die Änderungen z.B. mit dem „**Strg + S**“-Hotkey!
 
 ![Missing Figure11](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/Batch01.png)
 
-* _For instance, changed „!_DEMO“ to „MyName“_
-**Important:**
-A ⚠️ **maximum of 6 characters are allowed** for the name! A **minimum of 4 characters** ⚠️  is recommended([why 4 characters?](https://github.com/Incrementis/IEEE-Audacity-Savefiles-for-Player-Character-/issues/1)).
+* _Beispielsweise wurde „!_DEMO“ in „MyName“ geändert._
 
-Double left click the batch file “<game>_AsfPC_name_changer.bat_” to start the automatic renaming. Every file in „_raw_“ will be renamed and copied to „_renamed_“ folder(see image below for an example).
+**Wichtig**:
+Für den Namen sind ⚠️ **maximal 6 Zeichen erlaubt**! **Mindestens 4 Zeichen** ⚠️  sind empfohlen [warum 4 Zeichen?](https://github.com/Incrementis/IEEE-Audacity-Savefiles-for-Player-Character-/issues/1).
+
+Doppelklicken Sie mit der linken Maustaste auf die Batch-Datei “<game>_AsfPC_name_changer.bat_”, um die automatische Umbenennung zu starten. Jede Datei in „_raw_“ wird in den Ordner „_renamed_“ kopiert und umbenannt (siehe Beispiel in der unteren Abbildung).
 
 ![Missing Figure12](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/RenamingExample01.png)
 
-You can delete any sound files in the “_renamed_” folder that were not recorded or is needed.
-Congratulations, that's basically it and you've reached the end of this guide.
+Sie können alle Sounddateien im „_renamed_“ Ordner löschen, die nicht aufgenommen wurden oder benötigt werden.
+Herzlichen Glückwunsch, das ist im Grunde alles und Sie haben das Ende der Anleitung erreicht.
 
-If you would like to learn more about the names and their postfixes, please check out the following sources:
+Wenn Sie mehr über die Namen und ihre Postfixe erfahren möchten, schauen Sie sich bitte die folgenden Quellen an:
 
 * [BG:EE (Baldur's Gate:Enhanced Edition)](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Tables/BGEE/charsnd2DA_SLOTS.pdf)
 * [SoD (Siege of Dragonspear)](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Tables/SoD/charsnd2DA_SLOTS.pdf)
