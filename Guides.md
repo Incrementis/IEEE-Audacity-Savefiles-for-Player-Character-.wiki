@@ -295,7 +295,7 @@ Nach dem Export in den „_raw_“-Ordner könnte das Ergebnis wie in der untere
 * _B = Klicken Sie mit der linken Maustaste auf die Titelnummer, um danach zu sortieren_
 
 
-### Umbenennen der Sounddateiens
+### Umbenennen der Sounddateien
 Die Umbenennung ist für das Spiel intern relevant. Damit das Spielsystem weiß, was mit der Datei zu tun ist, muss sie entsprechend umbenannt werden. Stellen Sie vor dem Umbenennen der exportierten Sounddateien sicher, dass der Ordner „_renamed_“ vollständig leer ist.
 Klicken Sie nun mit der rechten Maustaste auf die Batch-Datei “<game>_AsfPC_name_changer.bat_”, öffnen Sie sie mit einem Texteditor(z.B. [Notepad++](https://notepad-plus-plus.org/downloads/)) und ändern Sie die in der unteren Abbildung gezeigte Zeile in einen neuen Namen, der Ihrer Meinung nach am besten passt. Speichern Sie die Änderungen z.B. mit dem „**Strg + S**“-Hotkey!
 
