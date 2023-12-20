@@ -198,7 +198,7 @@ Click on the flag to read the English description:
 
 16. Fertig!
 
-## Detailed Guide (recommended)
+## Deatillierte Anleitung (empfohlen)
 
 ### Audacity
 Bevor die [Audacity](https://www.audacityteam.org/)-Speicherdateien verwendet werden können, ist es notwendig, Audacity zu installieren. Audacity ist eine Audiobearbeitungs- und Aufnahmeanwendung. Es gibt viele [youtube videos](https://www.youtube.com/results?search_query=Audacity) darüber und es gibt auch eine [Bedienungsanleitung](https://manual.audacityteam.org/). Das GitHub-Repository finden Sie [hier](https://github.com/audacity), es kann aber auch von der [offiziellen Website](https://www.audacityteam.org/) heruntergeladen werden.
