@@ -1,5 +1,3 @@
-Welcome to the IEEE-Audacity-Savefiles-for-Player-Character- wiki!
-
 WORK IN PROGRESS!
 
 Klicke auf die Flagge, um die deutsche Beschreibung zu lesen: 
@@ -51,6 +49,7 @@ The first step is to [install Audacity](https://support.audacityteam.org/basics/
 _IEEE AsfPC_ is a short for „**Infinity Engine Enhanced Edition Audacity Savefiles for Player Character**“.
 The intent of _IEEE ASfPC_ is to provide the ability to record sound files for the main character in the Infinity Engine Enhanced Edition games. Planescape Torment Enhanced Edition is excluded from this, as the main character in this game already has a distinctive voice.
 Each game has its own Audacity save files and a batch file. The save files contain labeled tracks with lines recorded by default (see image below).
+
 ![Missing Figure1](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/AudacityTracks01.png)
 
 The batch file is intended to automate the naming of the recorded files after export. The relevant voice lines have been carefully filtered out of the game without compromising the consistency too much compared to the existing old voice lines in the game.
@@ -63,6 +62,24 @@ The following games have save files for different languages:
 ### Load Audacity Save File
 After installing Audacity, open the save file that suits your needs. Of course there is more than one way to do this.
 The easiest way is to double-click on a savefile with the left mouse button (see image below).
+
+![Missing Figure2](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/Folder01.png)
+
+Another option is to start Audacity first and then load the file(see image below).
+
+![Missing Figure3](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/AudacityOpenFile01.png)
+
+It doesn’t matter which way you prefer.
+
+### Content Audacity Savefile
+Depending on the games Audacity savefile, there will be different numbers of tracks, different nameing, different labeling of the tracks and audio clips visible(see image below).
+
+![Missing Figure4](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/AudacityTracks02.png)
+* _A = track name_
+* _B = label name_
+* _C = track(stereo)_
+* _D = recorded audio clip_
+
 
 
 
