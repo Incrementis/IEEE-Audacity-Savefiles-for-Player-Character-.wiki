@@ -125,8 +125,40 @@ When you click the „_Export_“ button, the „_Edit Metadata Tags_“ window 
 * _B = select specific XML_
 * _C = do not change the selected tags_
 
-Change the tags you need except “**Track Title**” and “**Track Number**”. Also, check the box next to "**Do not show when exporting audio**" unless you want to manually enter each tag field for each exported sound clip. If you made a typo in a field and want to access the metadata again when exporting tracks, you must follow the steps already explained in [here](#).
-After the multiple export into the „raw“ folder, the result could look like Figure10.
+Change the tags you need except “**Track Title**” and “**Track Number**”. Also, check the box next to "**Do not show when exporting audio**" unless you want to manually enter each tag field for each exported sound clip. If you made a typo in a field and want to access the metadata again when exporting tracks, you must follow the steps already explained in [here in first image](https://github.com/Incrementis/IEEE-Audacity-Savefiles-for-Player-Character-/wiki/Guides#export-all-tracks).
+After the multiple export into the „_raw_“ folder, the result could look like in image below.
+
+![Missing Figure10](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/RawExport01.png)
+
+* _A = Right click and you can select tags like “track number”_
+* _B = Left click on the track number tag to sort by that_
+
+
+### Rename All Soundfiles
+The renaming is internally relevant to the game. In order for the game system to know what to do with the file, it must be renamed accordingly. Before renaming the exported sound files, make sure that the “_renamed_” folder is completely empty.
+Now right-click on the batch file “<game>_AsfPC_name_changer.bat_”, open it with a text editor(e.g. [Notepad++](https://notepad-plus-plus.org/downloads/)) and change the line shown in image below to a new name that in your opinion fits best. Save the changes with e.g. „**Ctrl + S**“ hotkey!
+
+![Missing Figure11](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/Batch01.png)
+
+* _For instance, changed „!_DEMO“ to „MyName“_
+**Important:**
+A ⚠️ **maximum of 6 characters are allowed** for the name! A **minimum of 4 characters** ⚠️  is recommended([why 4 characters?](https://github.com/Incrementis/IEEE-Audacity-Savefiles-for-Player-Character-/issues/1)).
+
+Double left click the batch file “<game>_AsfPC_name_changer.bat_” to start the automatic renaming. Every file in „_raw_“ will be renamed and copied to „_renamed_“ folder(see image below for an example).
+
+![Missing Figure12](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/RenamingExample01.png)
+
+You can delete any sound files in the “_renamed_” folder that were not recorded or is needed.
+Congratulations, that's basically it and you've reached the end of this guide.
+
+If you would like to learn more about the names and their postfixes, please check out the following sources:
+
+* [BG:EE (Baldur's Gate:Enhanced Edition)](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Tables/BGEE/charsnd2DA_SLOTS.pdf)
+* [SoD (Siege of Dragonspear)](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Tables/SoD/charsnd2DA_SLOTS.pdf)
+* [BG2:EE (Baldur's Gate 2:Enhanced Edition)](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Tables/BGEE2/charsnd2DA_SLOTS.pdf)
+* [IWD:EE (Icewind Dale:Enhanced Edition)](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Tables/IWDEE/charsnd2DA_SLOTS.pdf)
+* gibberlings3 [adding soundsets to the ees using the ee soundset tool](https://www.gibberlings3.net/forums/topic/34560-adding-soundsets-to-the-ees-using-the-ee-soundset-tool/)
+
 
 ***
 Click on the flag to read the English description: 
