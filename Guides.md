@@ -166,7 +166,7 @@ Click on the flag to read the English description:
 [🇬🇧](https://github.com/Incrementis/IEEE-Audacity-Savefiles-for-Player-Character-/wiki/Guides#english-)
 
 
-# German 🇩🇪 
+# Deutsch 🇩🇪 
 ## Quick Guide (not recommended)
 1. Download and install [Audacity](https://www.audacityteam.org/)
 
