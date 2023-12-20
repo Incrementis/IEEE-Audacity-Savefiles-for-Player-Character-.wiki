@@ -44,7 +44,7 @@ The first step is to [install Audacity](https://support.audacityteam.org/basics/
 
 ### What is IEEE ASfPC?
 
-_IEEE AsfPC_ is a short for „**Infinity Engine Enhanced Edition Audacity Savefiles for Player Character**“.
+_IEEE ASfPC_ is a short for „**Infinity Engine Enhanced Edition Audacity Savefiles for Player Character**“.
 The intent of _IEEE ASfPC_ is to provide the ability to record sound files for the main character in the Infinity Engine Enhanced Edition games. Planescape Torment Enhanced Edition is excluded from this, as the main character in this game already has a distinctive voice.
 Each game has its own Audacity save files and a batch file. The save files contain labeled tracks with lines recorded by default (see image below).
 
