@@ -80,9 +80,38 @@ Depending on the games Audacity savefile, there will be different numbers of tra
 * _C = track(stereo)_
 * _D = recorded audio clip_
 
+**Important:** 
+You can delete the placeholder audio clips, but ⚠️ **do not delete the tracks and/or change their positions** ⚠️ , as the correct order is required for the correct numbering of the tracks.Do not delete any track or change its position.
+
+To record on a specific track, you must first select it and then press the “_Record_” button. Here is a more [detailed guide](https://manual.audacityteam.org/man/record.html).
+
+To prevent a new track from being created when recording, the „_Recording_“ settings should be as follows (see image below):
+
+![Missing Figure5](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/Preferences_Recording01.png)
+
+* „_Record on a new track_“ has to be unchecked.
+
+To open the „_Preference_“ window use the „**Ctrl + P**“ hotkey or go to „_Edit_“.
+
+### Export All Tracks
+When recording is complete, the audio clips need to be exported as WAV sound files. Before this step, there is an option to enable editable metadata (see image below).
+
+![Missing Figure6](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/Preferences_%20Import_%20Export01.png)
+
+* „_Show Metadata Tags editor before export_“ has to be checked.
+
+**Important:** 
+Next, make sure that every track ⚠️  **is not muted or soloed** (see image below).**First, look for an active “_Solo_” button** ⚠️ , as an active “_Solo_” automatically mutes the other tracks! Muted tracks are not exported.
+
+![Missing Figure7](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/SoloVsMute01.png)
+
+Muted tracks have grayed out audio clips.
+
+Then select all tracks with e.g. “**Ctrl + A**” hotkey and go to „_File→ Export→ Export Multiple_“ or alternatively use the „**Ctrl + Shift + L**“ hotkey. Doing that will open up the „[_Export Multiple_](https://manual.audacityteam.org/man/export_multiple.html)“ window. Before exporting, make sure the „_raw_“ folder is empty. The preferences have to be as in next image below shown.
 
 
 
+***
 Click on the flag to read the English description: 
 
 [🇬🇧](https://github.com/Incrementis/IEEE-Audacity-Savefiles-for-Player-Character-/wiki/Guides#english-)
