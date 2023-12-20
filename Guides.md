@@ -243,58 +243,58 @@ Abhängig von der Audacity-Sicherungsdatei des Spiels werden unterschiedliche An
 * _C = Aufnahmespur(stereo)_
 * _D = Aufgenommene Spur_
 
-**Important:** 
-You can delete the placeholder audio clips, but ⚠️ **do not delete the tracks and/or change their positions** ⚠️ , as the correct order is required for the correct numbering of the tracks.Do not delete any track or change its position.
+**Wichtig:** 
+Sie können die Platzhalter-Audioclips löschen, aber ⚠️ **nicht die Spuren löschen und/oder ihre Positionen ändern** ⚠️ , da die richtige Reihenfolge für die korrekte Nummerierung der Spuren erforderlich ist. Löschen Sie keine Spuren und ändern Sie ihre Position nicht.
 
-To record on a specific track, you must first select it and then press the “_Record_” button. Here is a more [detailed guide](https://manual.audacityteam.org/man/record.html).
+Um auf einer bestimmten Spur aufzunehmen, müssen Sie diese zunächst auswählen und dann auf die Schaltfläche “_Record_” klicken. Eine ausführlichere Anleitung finden Sie [hier](https://manual.audacityteam.org/man/record.html).
 
-To prevent a new track from being created when recording, the „_Recording_“ settings should be as follows (see image below):
+Um zu verhindern, dass bei der Aufnahme eine neue Spur erstellt wird, sollten die „_Recording_“ Einstellungen wie folgt sein (siehe untere Abbildung):
 
 ![Missing Figure5](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/Preferences_Recording01.png)
 
-* „_Record on a new track_“ has to be unchecked.
+* „_Record on a new track_“ muss deaktiviert werden.
 
-To open the „_Preference_“ window use the „**Ctrl + P**“ hotkey or go to „_Edit_“.
+Um das Fenster „_Preferences_“ zu öffnen, verwenden Sie den Hotkey  „**Strg + P**“  oder gehen Sie auf „_Edit_“.
 
-### Export All Tracks
-When recording is complete, the audio clips need to be exported as WAV sound files. Before this step, there is an option to enable editable metadata (see image below).
+### Alle Spuren Exportieren
+Wenn die Aufnahme abgeschlossen ist, müssen die Audioclips als WAV-Sounddateien exportiert werden. Vor diesem Schritt besteht die Möglichkeit, bearbeitbare Metadaten zu aktivieren (siehe untere Abbildung).
 
 ![Missing Figure6](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/Preferences_%20Import_%20Export01.png)
 
-* „_Show Metadata Tags editor before export_“ has to be checked.
+* „_Show Metadata Tags editor before export_“ muss aktiviert sein.
 
-**Important:** 
-Next, make sure that every track ⚠️  **is not muted or soloed** (see image below).**First, look for an active “_Solo_” button** ⚠️ , as an active “_Solo_” automatically mutes the other tracks! Muted tracks are not exported.
+**Wichtig**:
+Stellen Sie als Nächstes sicher, dass jede ⚠️ **Spur nicht stummgeschaltet oder auf Solo geschaltet ist** ⚠️  (siehe untere Abbildung). Suchen Sie zunächst nach einer aktiven „**Solo**“-Taste, da ein aktives „**Solo**“ die anderen Spuren automatisch stummschaltet! ⚠️ **Stummgeschaltete Titel werden nicht exportiert** ⚠️ .
 
 ![Missing Figure7](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/SoloVsMute01.png)
 
-Muted tracks have grayed out audio clips.
+Stummgeschaltete Audiospuren sind ausgegraut.
 
-Then select all tracks with e.g. “**Ctrl + A**” hotkey and go to „_File→ Export→ Export Multiple_“ or alternatively use the „**Ctrl + Shift + L**“ hotkey. Doing that will open up the „[_Export Multiple_](https://manual.audacityteam.org/man/export_multiple.html)“ window. Before exporting, make sure the „_raw_“ folder is empty. The preferences have to be as in next image below shown.
+Wählen Sie dann alle Spuren mit z.B. “**Ctrl + A**”-Hotkey und gehen Sie zu  „_File→ Export→ Export Multiple_“ oder verwenden Sie alternativ den Hotkey „**Ctrl + Shift + L**“. Dadurch wird das Fenster „[Export Multiple](https://manual.audacityteam.org/man/export_multiple.html)“ geöffnet. Stellen Sie vor dem Export sicher, dass der Ordner „_raw_“ leer ist. Die Einstellungen müssen wie in der unteren Abbildung sein.
 
 ![Missing Figure8](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/ExportMultiple01.png)
 
-* _A = Select "raw" folder in template folder_
-* _B = WAV format is required for automatic renaming_
-* _C = 16-bit works and has been tested_
-* _D = This is required for automatic renaming_
-* _E = This is required for automatic renaming_
+* _A = Ordner „raw“ im Vorlagenordner auswählen_
+* _B = WAV-Format ist für die automatische Umbenennung erforderlich_
+* _C = 16-Bit funktioniert und wurde getestet_
+* _D = Dies ist für die automatische Umbenennung erforderlich_
+* _E = Dies ist für die automatische Umbenennung erforderlich_
 
-When you click the „_Export_“ button, the „_Edit Metadata Tags_“ window opens. To load the correct file, click the „_Load_“ button and navigate to the location of the specific **XML** file (see image below).
+Wenn Sie auf die Schaltfläche  „_Export_“ klicken, öffnet sich das Fenster „_Edit Metadata Tags_“. Um die richtige Datei zu laden, klicken Sie auf die Schaltfläche „_Load_“ und navigieren Sie zum Speicherort der jeweiligen **XML**-Datei (siehe untere Abbildung)
 
 ![Missing Figure9](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/ExportMultiple02.png)
 
-* _A = navigate to the template folder_
-* _B = select specific XML_
-* _C = do not change the selected tags_
+* _A = Zum Vorlagenordner navigieren_
+* _B = spezifische XML auswählen_
+* _C = die ausgewählten Tags nicht ändern(„**Track Title**“ ändern auf „**Schlachtruf 1**“)_
 
-Change the tags you need except “**Track Title**” and “**Track Number**”. Also, check the box next to "**Do not show when exporting audio**" unless you want to manually enter each tag field for each exported sound clip. If you made a typo in a field and want to access the metadata again when exporting tracks, you must follow the steps already explained in [here in first image](https://github.com/Incrementis/IEEE-Audacity-Savefiles-for-Player-Character-/wiki/Guides#export-all-tracks).
-After the multiple export into the „_raw_“ folder, the result could look like in image below.
+Ändern Sie die benötigten Tags außer “**Track Number**”. Aktivieren Sie außerdem das Kontrollkästchen neben "**Do not show when exporting audio**"  es sei denn, Sie möchten jedes Tag-Feld für jeden exportierten Soundclip manuell eingeben. Wenn Sie z.B. einen Tippfehler in einem Feld gemacht haben und deshalb beim Exportieren der Spuren erneut auf die Metadaten zugreifen möchten, müssen Sie die bereits in [hier in der ersten Abbildung](https://github.com/Incrementis/IEEE-Audacity-Savefiles-for-Player-Character-/wiki/Guides#export-all-tracks). erläuterten Schritte befolgen.
+Nach dem Export in den „_raw_“-Ordner könnte das Ergebnis wie in der unteren Abbildung aussehen.
 
 ![Missing Figure10](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/RawExport01.png)
 
-* _A = Right click and you can select tags like “track number”_
-* _B = Left click on the track number tag to sort by that_
+* _A = Klicken Sie mit der rechten Maustaste und Sie können Reiter wie „Titelnummer“ auswählen_
+* _B = Klicken Sie mit der linken Maustaste auf die Titelnummer, um danach zu sortieren_
 
 
 ### Rename All Soundfiles
