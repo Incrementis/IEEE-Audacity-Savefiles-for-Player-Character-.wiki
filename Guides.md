@@ -311,7 +311,7 @@ Doppelklicken Sie mit der linken Maustaste auf die Batch-Datei “\<game>\_AsfPC
 
 ![Missing Figure12](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/RenamingExample01.png)
 
-Sie können alle Sounddateien im „_renamed_“ Ordner löschen, die nicht aufgenommen wurden oder benötigt werden.
+Sie können alle Sounddateien im „_renamed_“ Ordner löschen, die nicht aufgenommen wurden oder nicht benötigt werden.
 Herzlichen Glückwunsch, das ist im Grunde alles und Sie haben das Ende der Anleitung erreicht.
 
 Wenn Sie mehr über die Namen und ihre Postfixe erfahren möchten, schauen Sie sich bitte die folgenden Quellen an:
