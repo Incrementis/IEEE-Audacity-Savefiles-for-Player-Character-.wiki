@@ -26,9 +26,9 @@ Klicke Sie auf die Flagge, um die deutsche Beschreibung zu lesen:
 
 11. Make sure the „_renamed_“ folder is empty before files are automatically renamed.
 
-12. In “<game>_AsfPC_name_changer.bat_” change the line `Set name=!_DEMO` to a desired name. A maximum of 6 characters is allowed and a minimum of 4 characters is recommended.
+12. In “\<game>\_AsfPC_name_changer.bat” change the line `Set name=!_DEMO` to a desired name. A maximum of 6 characters is allowed and a minimum of 4 characters is recommended.
 
-13. Start „<game>_AsfPC_name_changer.bat_“ .
+13. Start „\<game>\_AsfPC_name_changer.bat“ .
 
 14. The renamed files can be found in the „_renamed_“ folder.
 
@@ -134,7 +134,7 @@ After the multiple export into the „_raw_“ folder, the result could look lik
 
 ### Rename All Soundfiles
 The renaming is internally relevant to the game. In order for the game system to know what to do with the file, it must be renamed accordingly. Before renaming the exported sound files, make sure that the “_renamed_” folder is completely empty.
-Now right-click on the batch file “<game>_AsfPC_name_changer.bat_”, open it with a text editor(e.g. [Notepad++](https://notepad-plus-plus.org/downloads/)) and change the line shown in image below to a new name that in your opinion fits best. Save the changes with e.g. „**Ctrl + S**“ hotkey!
+Now right-click on the batch file "\<game>\_AsfPC_name_changer.bat”, open it with a text editor(e.g. [Notepad++](https://notepad-plus-plus.org/downloads/)) and change the line shown in image below to a new name that in your opinion fits best. Save the changes with e.g. „**Ctrl + S**“ hotkey!
 
 ![Missing Figure11](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/Batch01.png)
 
@@ -143,7 +143,7 @@ Now right-click on the batch file “<game>_AsfPC_name_changer.bat_”, open it 
 **Important:**
 A ⚠️ **maximum of 6 characters are allowed** for the name! A **minimum of 4 characters** ⚠️  is recommended([why 4 characters?](https://github.com/Incrementis/IEEE-Audacity-Savefiles-for-Player-Character-/issues/1)).
 
-Double left click the batch file “<game>_AsfPC_name_changer.bat_” to start the automatic renaming. Every file in „_raw_“ will be renamed and copied to „_renamed_“ folder(see image below for an example).
+Double left click the batch file “\<game>\_AsfPC_name_changer.bat” to start the automatic renaming. Every file in „_raw_“ will be renamed and copied to „_renamed_“ folder(see image below for an example).
 
 ![Missing Figure12](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/RenamingExample01.png)
 
@@ -189,9 +189,9 @@ Click on the flag to read the English description:
 
 11. Stellen Sie sicher, dass der  „_renamed_“ Ordner leer ist, bevor Dateien automatisch umbenannt werden.
 
-12. Verändern Sie in “_<game>_AsfPC_name_changer.bat_” die Zeile `Set name=!_DEMO` mit einem Namen den Sie wollen. Es sind maximal 6 Zeichen zulässig und mindestens 4 Zeichen werden empfohlen.
+12. Verändern Sie in “\<game>\_AsfPC_name_changer.bat” die Zeile `Set name=!_DEMO` mit einem Namen den Sie wollen. Es sind maximal 6 Zeichen zulässig und mindestens 4 Zeichen werden empfohlen.
 
-13. Starten Sie „<game>_AsfPC_name_changer.bat_“ .
+13. Starten Sie „\<game>\_AsfPC_name_changer.bat“ .
 
 14. Die umbenannten Dateien finden Sie im Ordner „_renamed_“.
 
@@ -298,7 +298,7 @@ Nach dem Export in den „_raw_“-Ordner könnte das Ergebnis wie in der untere
 
 ### Umbenennen der Sounddateien
 Die Umbenennung ist für das Spiel intern relevant. Damit das Spielsystem weiß, was mit der Datei zu tun ist, muss sie entsprechend umbenannt werden. Stellen Sie vor dem Umbenennen der exportierten Sounddateien sicher, dass der Ordner „_renamed_“ vollständig leer ist.
-Klicken Sie nun mit der rechten Maustaste auf die Batch-Datei “<game>_AsfPC_name_changer.bat_”, öffnen Sie sie mit einem Texteditor(z.B. [Notepad++](https://notepad-plus-plus.org/downloads/)) und ändern Sie die in der unteren Abbildung gezeigte Zeile in einen neuen Namen, der Ihrer Meinung nach am besten passt. Speichern Sie die Änderungen z.B. mit dem „**Strg + S**“-Hotkey!
+Klicken Sie nun mit der rechten Maustaste auf die Batch-Datei “\<game>\_AsfPC_name_changer.bat”, öffnen Sie sie mit einem Texteditor(z.B. [Notepad++](https://notepad-plus-plus.org/downloads/)) und ändern Sie die in der unteren Abbildung gezeigte Zeile in einen neuen Namen, der Ihrer Meinung nach am besten passt. Speichern Sie die Änderungen z.B. mit dem „**Strg + S**“-Hotkey!
 
 ![Missing Figure11](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/Batch01.png)
 
@@ -307,7 +307,7 @@ Klicken Sie nun mit der rechten Maustaste auf die Batch-Datei “<game>_AsfPC_na
 **Wichtig**:
 Für den Namen sind ⚠️ **maximal 6 Zeichen erlaubt**! **Mindestens 4 Zeichen** ⚠️  sind empfohlen [warum 4 Zeichen?](https://github.com/Incrementis/IEEE-Audacity-Savefiles-for-Player-Character-/issues/1).
 
-Doppelklicken Sie mit der linken Maustaste auf die Batch-Datei “<game>_AsfPC_name_changer.bat_”, um die automatische Umbenennung zu starten. Jede Datei in „_raw_“ wird in den Ordner „_renamed_“ kopiert und umbenannt (siehe Beispiel in der unteren Abbildung).
+Doppelklicken Sie mit der linken Maustaste auf die Batch-Datei “\<game>\_AsfPC_name_changer.bat”, um die automatische Umbenennung zu starten. Jede Datei in „_raw_“ wird in den Ordner „_renamed_“ kopiert und umbenannt (siehe Beispiel in der unteren Abbildung).
 
 ![Missing Figure12](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/RenamingExample01.png)
 
