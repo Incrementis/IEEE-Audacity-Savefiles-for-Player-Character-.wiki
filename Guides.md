@@ -114,6 +114,7 @@ Then select all tracks with e.g. “**Ctrl + A**” hotkey and go to „_File→
 * _C = 16-bit works and has been tested_
 * _D = This is required for automatic renaming_
 * _E = This is required for automatic renaming_
+* _F = This option overwrites existing audio files with the same name_
 
 When you click the „_Export_“ button, the „_Edit Metadata Tags_“ window opens. To load the correct file, click the „_Load_“ button and navigate to the location of the specific **XML** file (see image below).
 
@@ -278,6 +279,7 @@ Wählen Sie dann alle Spuren mit z.B. “**Ctrl + A**”-Hotkey und gehen Sie zu
 * _C = 16-Bit funktioniert und wurde getestet_
 * _D = Dies ist für die automatische Umbenennung erforderlich_
 * _E = Dies ist für die automatische Umbenennung erforderlich_
+* _F = Diese Option überschreibt bereits existierende Audiodateien, die gleich benannt sind_
 
 Wenn Sie auf die Schaltfläche  „_Export_“ klicken, öffnet sich das Fenster „_Edit Metadata Tags_“. Um die richtige Datei zu laden, klicken Sie auf die Schaltfläche „_Load_“ und navigieren Sie zum Speicherort der jeweiligen **XML**-Datei (siehe untere Abbildung)
 
