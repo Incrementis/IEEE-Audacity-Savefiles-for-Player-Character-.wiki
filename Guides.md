@@ -264,7 +264,7 @@ Wenn die Aufnahme abgeschlossen ist, müssen die Audioclips als WAV-Sounddateien
 * „_Show Metadata Tags editor before export_“ muss aktiviert sein.
 
 **Wichtig**:
-Stellen Sie als Nächstes sicher, dass jede ⚠️ **Spur nicht stummgeschaltet oder auf Solo geschaltet ist** ⚠️  (siehe untere Abbildung). Suchen Sie zunächst nach einer aktiven „**Solo**“-Taste, da ein aktives „**Solo**“ die anderen Spuren automatisch stummschaltet! ⚠️ **Stummgeschaltete Titel werden nicht exportiert** ⚠️ .
+Stellen Sie als Nächstes sicher, dass jede ⚠️ **Spur nicht stummgeschaltet oder auf Solo geschaltet ist** ⚠️  (siehe untere Abbildung). Suchen Sie zunächst nach einer aktiven „**Solo**“-Taste, da ein aktives „**Solo**“ die anderen Spuren automatisch stummschaltet! ⚠️ **Stummgeschaltete Spuren werden nicht exportiert** ⚠️ .
 
 ![Missing Figure7](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/SoloVsMute01.png)
 
