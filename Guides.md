@@ -92,7 +92,7 @@ To prevent a new track from being created when recording, the „_Recording_“ 
 To open the „_Preference_“ window use the „**Ctrl + P**“ hotkey or go to „_Edit_“.
 
 ### Export All Tracks
-When recording is complete, the audio clips need to be exported as WAV sound files. Before this step, there is an option to enable editable metadata. This is only neccessary for `Audacity v3.0.0.` For `Audacity v3.4.2` this step can be ignored. (see image below).
+When recording is complete, the audio clips need to be exported as WAV sound files. Before this step, there is an option to enable editable metadata. This is only neccessary for `Audacity v3.0.0`(see image below). For `Audacity v3.4.2` this step can be ignored. 
 
 ![Missing Figure6](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/Preferences_%20Import_%20Export01.png)
 
