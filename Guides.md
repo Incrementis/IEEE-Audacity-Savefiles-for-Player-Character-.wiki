@@ -12,7 +12,7 @@ Klicke Sie auf die Flagge, um die deutsche Beschreibung zu lesen:
 
 4. Do your recordings.
 
-5. In „_Edit/Preferences…_“ check the „**Show Metadata Tags editor before export**“ ceckbox.
+5. In „_Edit/Preferences…_“ check the „**Show Metadata Tags editor before export**“ ceckbox(needed only for  Audacity `v3.0.0`).
 
 6. Make sure the „_raw_“ folder is empty before exporting. Otherwise, old files will remain and the folder will end up containing sound files that may not be needed. 
 
@@ -74,7 +74,7 @@ Depending on the games Audacity savefile, there will be different numbers of tra
 
 ![Missing Figure4](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/AudacityTracks02.png)
 * _A = track name_
-* _B = label name_
+* _B = label name (not present at Audacity 3.6.1)_
 * _C = track(stereo)_
 * _D = recorded audio clip_
 
@@ -92,7 +92,7 @@ To prevent a new track from being created when recording, the „_Recording_“ 
 To open the „_Preference_“ window use the „**Ctrl + P**“ hotkey or go to „_Edit_“.
 
 ### Export All Tracks
-When recording is complete, the audio clips need to be exported as WAV sound files. Before this step, there is an option to enable editable metadata. This is only neccessary for `Audacity v3.0.0`(see image below). For `Audacity v3.4.2` this step can be ignored. 
+When recording is complete, the audio clips need to be exported as WAV sound files. Before this step, there is an option to enable editable metadata. This is only neccessary for `Audacity v3.0.0`(see image below). For `Audacity v3.4.2` and `v3.6.1` this step can be ignored, because metadata can now be reached and loaded by going to „_Edit→ Metadata Editor_“.
 
 ![Missing Figure6](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/Preferences_%20Import_%20Export01.png)
 
@@ -105,8 +105,8 @@ Next, make sure that every track ⚠️  **is not muted or soloed** (see image b
 
 Muted tracks have grayed out audio clips.
 
-Then select all tracks with e.g. “**Ctrl + A**” hotkey and go to „_File→ Export→ Export Multiple_“ or alternatively use the „**Ctrl + Shift + L**“ (`Audacity v3.0.0`) hotkey or „**Ctrl + Shift + E**“(`Audacity v3.4.2`) hotkey. Doing that will open up the „[_Export Multiple_](https://manual.audacityteam.org/man/export_multiple.html)“ window(`Audacity v3.0.0`). 
-In `Audacity v3.4.2` select in area „_Export Range_“ the radio button „_mulitple Files_“ to see the same options as in next image below. For comfort `Audacity v3.4.2` offers here a button for „_Edit Metadata_“.
+Then select all tracks with e.g. “**Ctrl + A**” hotkey and go to „_File→ Export→ Export Multiple_“ or alternatively use the „**Ctrl + Shift + L**“ (`Audacity v3.0.0`) hotkey or „**Ctrl + Shift + E**“(`Audacity v3.4.2 and v3.6.1`) hotkey. Doing that will open up the „[_Export Multiple_](https://manual.audacityteam.org/man/export_multiple.html)“ window(`Audacity v3.0.0`). 
+In `Audacity v3.4.2 and v3.6.1` select in area „_Export Range_“ the radio button „_mulitple Files_“ to see the same options as in next image below. For comfort `Audacity v3.4.2 and in v3.6.1` offers here a button for „_Edit Metadata_“.
 Before exporting, make sure the „_raw_“ folder is empty. The preferences have to be as in next image below shown.
 
 ![Missing Figure8](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/ExportMultiple01.png)
@@ -127,7 +127,7 @@ When you click the „_Export_“ button, the „_Edit Metadata Tags_“ window 
 * _C = do not change the selected tags_
 
 Change the tags you need except “**Track Title**” and “**Track Number**”. Also, check the box next to "**Do not show when exporting audio**" unless you want to manually enter each tag field for each exported sound clip. If you made a typo in a field and want to access the metadata again when exporting tracks, you must follow the steps already explained in [here in first image](https://github.com/Incrementis/IEEE-Audacity-Savefiles-for-Player-Character-/wiki/Guides#export-all-tracks)(`Audacity v3.0.0`).
-For `Audacity v3.4.2` use „**_Edit Metadata_**“ which is explained [here](https://github.com/Incrementis/IEEE-Audacity-Savefiles-for-Player-Character-/wiki/Guides#export-all-tracks) immediately after the second image.
+For `Audacity v3.4.2 and 3.6.1` use „**_Edit Metadata_**“ which is explained [here](https://github.com/Incrementis/IEEE-Audacity-Savefiles-for-Player-Character-/wiki/Guides#export-all-tracks) immediately after the second image.
 After the multiple export into the „_raw_“ folder, the result could look like in image below.
 
 ![Missing Figure10](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/RawExport01.png)
@@ -179,7 +179,7 @@ Click on the flag to read the English description:
 
 4. Machen Sie ihre Ton-Aufnahmen.
 
-5. Aktivieren Sie unter „_Edit/Preferences…_“ das Kontrollkästchen  „**Show Metadata Tags editor before export**“.
+5. Aktivieren Sie unter „_Edit/Preferences…_“ das Kontrollkästchen  „**Show Metadata Tags editor before export**“(gültig für Audacity v3.0.0).
 
 6. Stellen Sie sicher, dass der Ordner „_raw_“ vor dem Exportieren leer ist. Andernfalls bleiben alte Dateien erhalten und der Ordner enthält am Ende Sounddateien, die möglicherweise nicht benötigt werden. 
 
@@ -242,7 +242,7 @@ Abhängig von der Audacity-Sicherungsdatei des Spiels werden unterschiedliche An
 
 ![Missing Figure4](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/AudacityTracks02.png)
 * _A = Name der Aufnahmespur_
-* _B = Beschriftung_
+* _B = Beschriftung(nicht vorhanden bei Audacity 3.6.1)_
 * _C = Aufnahmespur(stereo)_
 * _D = Aufgenommene Spur_
 
@@ -260,7 +260,7 @@ Um zu verhindern, dass bei der Aufnahme eine neue Spur erstellt wird, sollten di
 Um das Fenster „_Preferences_“ zu öffnen, verwenden Sie den Hotkey  „**Strg + P**“  oder gehen Sie auf „_Edit_“.
 
 ### Alle Spuren Exportieren
-Wenn die Aufnahme abgeschlossen ist, müssen die Audioclips als WAV-Sounddateien exportiert werden. Vor diesem Schritt besteht die Möglichkeit, bearbeitbare Metadaten zu aktivieren (siehe untere Abbildung). Dies ist nur für `Audacity v3.0.0` notwendig. Für `Audacity v3.4.2` kann dieser Schritt ignoriert werden.
+Wenn die Aufnahme abgeschlossen ist, müssen die Audioclips als WAV-Sounddateien exportiert werden. Vor diesem Schritt besteht die Möglichkeit, bearbeitbare Metadaten zu aktivieren (siehe untere Abbildung). Dies ist nur für `Audacity v3.0.0` notwendig. Für `Audacity v3.4.2 und v3.6.1 ` kann dieser Schritt ignoriert werden, da die Metadata über „Edit→ Metadata Editor“ erreicht werden und geladen werden kann.
 
 ![Missing Figure6](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/Preferences_%20Import_%20Export01.png)
 
@@ -273,7 +273,7 @@ Stellen Sie als Nächstes sicher, dass jede ⚠️ **Spur nicht stummgeschaltet 
 
 Stummgeschaltete Audiospuren sind ausgegraut.
 
-Wählen Sie dann alle Spuren mit z.B. “**Strg + A**”-Hotkey und gehen Sie zu  „_File→ Export→ Export Multiple_“ oder verwenden Sie alternativ den Hotkey „**Strg + Shift + L**“(`Audacity v3.0.0`) oder „**Strg + Shift + E**“(`Audacity v3.4.2`). Dadurch wird das Fenster „[Export Multiple](https://manual.audacityteam.org/man/export_multiple.html)“ geöffnet(`Audacity v3.0.0`). Wählen Sie in `Audacity v3.4.2` im Bereich „_Export Range_“ das Optionsfeld „_mulitple Files_“ aus, um dieselbe Option wie im nächsten Bild anzuzeigen. Zur Vereinfachung bietet `Audacity v3.4.2` eine Schaltfläche für „_Edit Metadata_“.
+Wählen Sie dann alle Spuren mit z.B. “**Strg + A**”-Hotkey und gehen Sie zu  „_File→ Export→ Export Multiple_“ oder verwenden Sie alternativ den Hotkey „**Strg + Shift + L**“(`Audacity v3.0.0`) oder „**Strg + Shift + E**“(`Audacity v3.4.2 und v3.6.1`). Dadurch wird das Fenster „[Export Multiple](https://manual.audacityteam.org/man/export_multiple.html)“ geöffnet(`Audacity v3.0.0`). Wählen Sie in `Audacity v3.4.2 und v3.6.1` im Bereich „_Export Range_“ das Optionsfeld „_mulitple Files_“ aus, um dieselbe Option wie im nächsten Bild anzuzeigen. Zur Vereinfachung bietet `Audacity v3.4.2 und v3.6.1` eine Schaltfläche für „_Edit Metadata_“.
 
 Stellen Sie vor dem Export sicher, dass der Ordner „_raw_“ leer ist. Die Einstellungen müssen wie in der unteren Abbildung sein.
 
@@ -295,7 +295,7 @@ Wenn Sie auf die Schaltfläche  „_Export_“ klicken, öffnet sich das Fenster
 * _C = die ausgewählten Tags nicht ändern(„**Track Title**“ ändern auf „**Schlachtruf 1**“)_
 
 Ändern Sie die benötigten Tags außer “**Track Number**”. Aktivieren Sie außerdem das Kontrollkästchen neben "**Do not show when exporting audio**"  es sei denn, Sie möchten jedes Tag-Feld für jeden exportierten Soundclip manuell eingeben. Wenn Sie z.B. einen Tippfehler in einem Feld gemacht haben und deshalb beim Exportieren der Spuren erneut auf die Metadaten zugreifen möchten, müssen Sie die bereits in [hier in der ersten Abbildung](https://github.com/Incrementis/IEEE-Audacity-Savefiles-for-Player-Character-/wiki/Guides#alle-spuren-exportieren) erläuterten Schritte befolgen(`Audacity v3.0.0`).
-Für `Audacity v3.4.2` verwenden Sie „_Edit Metadata_“, was unmittelbar [hier](https://github.com/Incrementis/IEEE-Audacity-Savefiles-for-Player-Character-/wiki/Guides#alle-spuren-exportieren) nach der zweiten Abbildung erläutert wird.
+Für `Audacity v3.4.2 und v3.6.1` verwenden Sie „_Edit Metadata_“, was unmittelbar [hier](https://github.com/Incrementis/IEEE-Audacity-Savefiles-for-Player-Character-/wiki/Guides#alle-spuren-exportieren) nach der zweiten Abbildung erläutert wird.
 Nach dem Export in den „_raw_“-Ordner könnte das Ergebnis wie in der unteren Abbildung aussehen.
 
 ![Missing Figure10](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Images/RawExport01.png)
