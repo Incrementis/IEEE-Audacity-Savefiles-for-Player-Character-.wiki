@@ -1,3 +1,10 @@
+🚨 STOP! The wiki is no longer maintained.
+
+🚨 STOPP! Das Wiki wird nicht mehr gepflegt.
+
+* [HowTo Guide English](https://github.com/Incrementis/IEEE-Audacity-Savefiles-for-Player-Character-/blob/main/guides/EN_HowTo.pdf)
+* [HowTo Guide Deutsch](https://github.com/Incrementis/IEEE-Audacity-Savefiles-for-Player-Character-/blob/main/guides/GER_HowTo.pdf)
+
 Klicke Sie auf die Flagge, um die deutsche Beschreibung zu lesen: 
 
 [🇩🇪](https://github.com/Incrementis/IEEE-Audacity-Savefiles-for-Player-Character-/wiki/Guides#deutsch-)
